@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Rotary Speaker: a free rotary speaker plugin for bass, in development</title>
+  <meta name="description" content="A free, open-source rotary speaker for bass: a spinning horn over a bass rotor that keeps the low end solid. In development, with no release yet.">
+  <meta property="og:title" content="Open Rotary Speaker">
+  <meta property="og:description" content="A free, open-source rotary speaker for bass: a spinning horn over a bass rotor that keeps the low end solid. In development, with no release yet.">
+  <meta property="og:image" content="screenshots/plugin.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Open Rotary Speaker</a>
+    <nav>
+      <a class="hub" href="https://hamelatoire-plugins.github.io/">&larr; All plugins</a>
+      <a href="#features">Features</a>
+      <a href="#formats">Formats</a>
+      <a href="https://github.com/hamelatoire-plugins/open-plugins/tree/main/plugins/open-rotary-speaker">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <h1>Open Rotary Speaker</h1>
+        <p class="lede">A free rotary speaker for bass. A spinning horn swings the highs in level and pitch,
+          over a bass rotor that keeps the low end solid.</p>
+        <ul class="tags">
+          <li>Not released yet</li>
+          <li>Free and open source (GPL)</li>
+        </ul>
+        <div class="actions">
+          <a class="button" href="https://github.com/hamelatoire-plugins/open-plugins/tree/main/plugins/open-rotary-speaker">Source on GitHub</a>
+        </div>
+      </div>
+      <figure class="shot">
+        <img src="screenshots/plugin.png" width="1280" height="800"
+             alt="Open Rotary Speaker's window: the Stop, Slow and Fast switch with Slow chosen, a circle with a dot for the horn's turn, and the Horn, Bass rotor, Crossover, Mix and Output knobs at their defaults">
+        <figcaption>The development version, with its default settings</figcaption>
+      </figure>
+    </div>
+
+    <section id="status">
+      <div class="wrap">
+        <h2>Still in development</h2>
+        <p class="sub">There's nothing to download yet, and the controls can still change.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>An early window</h3>
+            <p>It has every control and a picture of the horn turning, and you can
+              resize it. Its full layout is still to come.</p>
+          </div>
+          <div class="card">
+            <h3>Try it from source</h3>
+            <p>You can
+              <a href="https://github.com/hamelatoire-plugins/open-plugins/tree/main/plugins/open-rotary-speaker#building">build
+              the development version</a> yourself. Its controls can still change, so
+              don't rely on it in a project you want to keep.</p>
+          </div>
+          <div class="card">
+            <h3>Need movement today?</h3>
+            <p><a href="https://hamelatoire-plugins.github.io/open-chorus/">Open
+              Chorus</a>,
+              <a href="https://hamelatoire-plugins.github.io/open-tremolo/">Open
+              Tremolo</a> and
+              <a href="https://hamelatoire-plugins.github.io/open-vibrato/">Open
+              Vibrato</a> are released.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>What it does today</h2>
+        <p class="sub">What the source code does now, before any release.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Stop, Slow or Fast</h3>
+            <p>The horn turns 0.8 times a second on Slow and 6.5 on Fast. The bass rotor
+              turns at 70% of that.</p>
+          </div>
+          <div class="card">
+            <h3>Rotors with weight</h3>
+            <p>A change of speed takes a few seconds, as the rotors spin up or slow
+              down. The bass rotor is the slower one.</p>
+          </div>
+          <div class="card">
+            <h3>Horn</h3>
+            <p>How far the horn swings the highs in level and pitch.</p>
+          </div>
+          <div class="card">
+            <h3>Bass rotor</h3>
+            <p>How far the lows swing in level. It starts low, at 15%.</p>
+          </div>
+          <div class="card">
+            <h3>A solid low end</h3>
+            <p>The lows never go through the horn's delay, so their pitch doesn't move.</p>
+          </div>
+          <div class="card">
+            <h3>Crossover</h3>
+            <p>Where the bass rotor hands over to the horn, from 120 to 800&nbsp;Hz.</p>
+          </div>
+          <div class="card">
+            <h3>Stereo</h3>
+            <p>The two sides swing opposite each other. It runs in mono too.</p>
+          </div>
+          <div class="card">
+            <h3>Mix and Output</h3>
+            <p>Blend the effect with the dry sound, then set the level from -24 to
+              +12&nbsp;dB.</p>
+          </div>
+          <div class="card">
+            <h3>No latency</h3>
+            <p>It reports none to your DAW, and the lows and the dry sound aren't
+              delayed at all.</p>
+          </div>
+          <div class="card">
+            <h3>Free, for good</h3>
+            <p>Licensed GPL-3.0-or-later. Read it, build it, change it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formats">
+      <div class="wrap">
+        <h2>Formats</h2>
+        <p class="sub">What the source builds, for Windows, macOS and Linux. There's no Audio Unit yet, so
+          it doesn't work in Logic Pro or GarageBand.</p>
+        <div class="grid two">
+          <div class="card">
+            <h3>VST3</h3>
+            <p>For most DAWs: Ableton Live, Cubase, Studio One, Reaper, FL Studio, Bitwig and more.</p>
+          </div>
+          <div class="card">
+            <h3>CLAP</h3>
+            <p>For DAWs with CLAP support, such as Bitwig, Reaper and Studio One.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Open Rotary Speaker is free software under the
+      <a href="https://github.com/hamelatoire-plugins/open-plugins/blob/main/plugins/open-rotary-speaker/COPYING">GPL-3.0-or-later</a>.
+      Source and build instructions are on
+      <a href="https://github.com/hamelatoire-plugins/open-plugins/tree/main/plugins/open-rotary-speaker">GitHub</a>.
+      It's one of the free <a href="https://hamelatoire-plugins.github.io/">Hamelatoire audio plugins</a>.
+      VST is a trademark of Steinberg Media Technologies GmbH.
+    </div>
+  </footer>
+</body>
+</html>
